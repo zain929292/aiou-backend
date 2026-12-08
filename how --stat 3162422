@@ -1,0 +1,22 @@
+* [33m9166a7f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m bill
+* [33me5671f5[m bill
+* [33m78391a8[m appointment
+* [33m5bfe1d6[m appointment
+* [33m4f90dbe[m appointment
+* [33ma9d151e[m appointmnet
+* [33m529da2a[m patient
+* [33m35d5d83[m patient visit added
+* [33m4062077[m bill
+* [33m14b3e76[m bill calculation by patient id
+*   [33m92ac0af[m Merge branch 'main' of https://github.com/hammad-spark/hms_backend
+[32m|[m[33m\[m  
+[32m|[m * [33m3162422[m delete method add
+* [33m|[m [33m7f0806a[m bill calculated by patient id
+[33m|[m[33m/[m  
+* [33m984cd9c[m payroll crud completed
+* [33mac82df0[m object populate
+* [33mec3ecc9[m add resoures in ipd
+* [33mcc9dc5a[m sample type recieved from lab test
+* [33m806d9e1[m price added in lab booking
+* [33m180c64f[m latest
+* [33m3b709b4[m payroll and some lab result changings
